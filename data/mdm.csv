@@ -1,0 +1,12 @@
+serial,owner,location,os,patch_status
+A001,Alex,Boston,macOS,compliant
+A002,Pat,Boston,Windows,pending
+A004,Jo,Remote,macOS,compliant
+A005,Morgan,Boston,macOS,compliant
+A006,Riley,Remote,Windows,compliant
+A007,Jordan,Boston,Windows,overdue
+A008,Casey,Remote,macOS,compliant
+A009,Shawn,Boston,Windows,compliant
+A010,Drew,BOSTON,macOS,up to date
+A011,Jamie,Remote,Windows,
+A012,Quinn,Boston,Windows,compliant
